@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Expense Tracker & Monthly Analytics
 
 A command-line personal finance and expense tracking application built with **Python**, **SQLite (`sqlite3`)**, and **Matplotlib**.
@@ -29,3 +30,6 @@ git commit -m "Initial commit: SQLite expense tracker with budget alerts and Mat
 git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/expense-tracker-analytics.git
 git push -u origin main 
+=======
+# expense-tracker-analytics
+>>>>>>> 00214b23aada8a6c7d3f71f7f42493c1f2ed9013
