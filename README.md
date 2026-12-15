@@ -1,8 +1,8 @@
-Personal Expense Tracker & Monthly Analytics
+# **Personal Expense Tracker & Monthly Analytics**
 
 A simple, easy-to-use command-line tool that helps you record daily spending, stick to monthly budgets, and see where your money goes through clear visual charts.
 
-Why I Built This
+# **Why I Built This**
 
 Keeping track of daily expenses in your head or on paper is hard, and plain spreadsheets get messy fast. This program gives you a clean, menu-driven way to log every rupee you spend, warns you before you overspend in any category, and turns your numbers into an easy-to-read monthly bar chart.
 
