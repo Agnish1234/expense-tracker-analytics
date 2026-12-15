@@ -33,8 +33,8 @@ Keeping track of daily expenses in your head or on paper is hard, and plain spre
 
 # Project Files
 
-• tracker.py — The main Python program containing all menus, database rules, and chart logic.
+• *tracker.py* — The main Python program containing all menus, database rules, and chart logic.
 
-• expenses.db — Created automatically the first time you run the app to store your personal records safely on your machine.
+• *expenses.db* — Created automatically the first time you run the app to store your personal records safely on your machine.
 
-• monthly_trends.png — Generated whenever you view your monthly spending chart.
+• *monthly_trends.png* — Generated whenever you view your monthly spending chart.
