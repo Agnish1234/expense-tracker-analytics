@@ -26,13 +26,9 @@ Keeping track of daily expenses in your head or on paper is hard, and plain spre
 • Python 3 installed on your system.
 • Matplotlib (used to draw the monthly bar chart).
 
-**2. Step-by-Step Setup**
+**2. Step-by-Step Setup**: Open your terminal or command prompt inside the project folder and run these two commands: *bash, pip install matplotlib, python tracker.py*
 
-Open your terminal or command prompt inside the project folder and run these two commands: *bash, pip install matplotlib, python tracker.py*
-
-**3. Follow the On-Screen Menu**
-
-Once the program starts, just type a number from 1 to 8 and press Enter to add an expense, set a budget, or view your monthly chart.
+**3. Follow the On-Screen Menu**: Once the program starts, just type a number from 1 to 8 and press Enter to add an expense, set a budget, or view your monthly chart.
 
 # Project Files
 
