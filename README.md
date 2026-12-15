@@ -1,35 +1,41 @@
-<<<<<<< HEAD
-# Personal Expense Tracker & Monthly Analytics
+Personal Expense Tracker & Monthly Analytics
 
-A command-line personal finance and expense tracking application built with **Python**, **SQLite (`sqlite3`)**, and **Matplotlib**.
+A simple, easy-to-use command-line tool that helps you record daily spending, stick to monthly budgets, and see where your money goes through clear visual charts.
 
-## Features
-- **Full CRUD Operations:** Add, view, update, and delete daily expenses stored persistently in SQLite.
-- **Data Integrity & Validation:** Enforces `DD-MM-YYYY` date validation (`datetime`) and parameterized `?` SQL queries.
-- **Monthly Budget Alerts:** Set category-wise monthly limits with automatic 80% warning and 100% exceeded alerts.
-- **Category Summaries & Visual Charts:** View spending breakdowns by category and generate monthly trend bar charts (`monthly_trends.png`).
+Why I Built This
 
-## How to Run
-   **python tracker.py**
+Keeping track of daily expenses in your head or on paper is hard, and plain spreadsheets get messy fast. This program gives you a clean, menu-driven way to log every rupee you spend, warns you before you overspend in any category, and turns your numbers into an easy-to-read monthly bar chart.
 
-### Step 2: Create a New Empty Repository on GitHub
-1. Log into **GitHub** and click the **`+`** icon (top right) -> **New repository**.
-2. Name it **`expense-tracker-analytics`** (keep it **Public**).
-3. Leave **"Add a README file"** and **".gitignore"** **unchecked** (since you just created them locally).
-4. Click **Create repository** and copy the HTTPS URL shown on screen (e.g., `https://github.com/YOUR_USERNAME/expense-tracker-analytics.git`).
+What You Can Do With It
 
----
+• Save Expenses Permanently: Add, view, edit, or delete your daily expenses. Everything is safely saved on your computer in a local database (expenses.db), so your records never disappear when you close the window.
+• Catch Mistakes Automatically: If you accidentally type letters instead of a price, enter a negative amount, or type a fake calendar date, the app politely warns you instead of crashing.
+• Get Budget Warnings: Set a monthly spending limit for categories like Food or Travel. The app automatically alerts you when you hit 80% of your limit and warns you if you cross 100%.
+• See Category Totals: Instantly view how much money you spent in each category or filter the list to inspect one category at a time.
+• Generate Monthly Trend Charts: With one click, turn your spending history into a clean bar chart saved directly to your folder as monthly_trends.png.
 
-### Step 3: Push from Your VS Code Terminal
-Open your terminal inside `E:\Python Development\expense_tracker` and run these commands one by one:
+How to Run It on Your Computer
 
-```powershell
-git init
-git add .
-git commit -m "Initial commit: SQLite expense tracker with budget alerts and Matplotlib analytics"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/expense-tracker-analytics.git
-git push -u origin main 
-=======
-# expense-tracker-analytics
->>>>>>> 00214b23aada8a6c7d3f71f7f42493c1f2ed9013
+
+1. What You Need
+
+• Python 3 installed on your system.
+• Matplotlib (used to draw the monthly bar chart).
+
+2. Step-by-Step Setup
+
+Open your terminal or command prompt inside the project folder and run these two commands:
+bash
+pip install matplotlib
+python tracker.py
+Use code with caution.
+
+3. Follow the On-Screen Menu
+
+Once the program starts, just type a number from 1 to 8 and press Enter to add an expense, set a budget, or view your monthly chart.
+
+Project Files
+
+• tracker.py — The main Python program containing all menus, database rules, and chart logic.
+• expenses.db — Created automatically the first time you run the app to store your personal records safely on your machine.
+• monthly_trends.png — Generated whenever you view your monthly spending chart.
